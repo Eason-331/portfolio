@@ -1,9 +1,9 @@
 // Keep public profile information here. Leave unpublished destinations empty.
 export const profile = {
-  name: "",
+  name: "Yuchen Lu",
   university: "ETH Zürich",
   universityUrl: ["https://ethz.ch/en.html", "https://ethz.ch/de.html"],
-  email: "",
+  email: "2816217461@qq.com",
   github: "",
   linkedin: "",
 };
@@ -11,7 +11,7 @@ export const profile = {
 export const content = {
   en: {
     language: "English",
-    namePlaceholder: "[Your Name]",
+    namePlaceholder: "Yuchen Lu",
     student: "Student at ETH Zürich",
     location: "Zürich, Switzerland",
     greeting: "Hi, I’m",
